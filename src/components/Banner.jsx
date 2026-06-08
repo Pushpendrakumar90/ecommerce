@@ -18,7 +18,7 @@ export default function Banner() {
                     <div className="mt-sm-5 mt-4">
                         <Link className="btn btn-outline-primary btn-style mr-2" to="/about"> Read More <span
                                 className="fa fa-chevron-right"></span></Link>
-                        <Link className="btn btn-primary btn-style" to="/contact"> Order Now <span
+                        <Link className="btn btn-primary btn-style" to="/menu"> Order Now <span
                                 className="fa fa-chevron-right"></span></Link>
                     </div>
                 </div>

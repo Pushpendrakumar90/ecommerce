@@ -27,7 +27,6 @@ export default function MenuItem() {
                         </Placeholder>
 
                         <Placeholder as={Card.Text} animation="glow">
-                            {!data && <Placeholder xs={7} > </Placeholder>}
                             {data && <p className='text-dark'>{data} , <span>Price: ${price}</span></p>}
                         </Placeholder>
 
